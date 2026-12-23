@@ -50,14 +50,6 @@
   <img src="https://streak-stats.demolab.com?user=ta2saditaksas&theme=tokyonight" />
 </p>
 
----
-
-<a href="https://www.linkedin.com/in/tassadit-aksas" target="_blank"> 
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="35" height="35" alt="Linkedin" /> 
-</a> 
-
----
-## O.O 
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ta2saditaksas/ta2saditaksas/main/pic.gif" width="700"/>
