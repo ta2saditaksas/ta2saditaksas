@@ -2,18 +2,9 @@
 <h3 align="center"> </h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ta2saditaksas&label=Profile%20views&color=0e75b6&style=flat" />
 </p>
 
----
 
-##  About Me
-
--  Computer Science student 
--  Always learning something new  
--  Fun fact: My name means HAPPPYYYYY in my native language (❁´◡`❁) 
-
----
 
 <h2 align="left"> Programming Languages</h2> 
 <div align="left">
