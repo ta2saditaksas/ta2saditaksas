@@ -36,14 +36,6 @@
 
 ---
 
-##  GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ta2saditaksas&layout=compact&theme=tokyonight" />
-</p>
-
----
-
 ##  Streak & Activity
 
 <p align="center">
